@@ -30,7 +30,7 @@ export default function Login() {
         <svg className="leaf" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M4 20C4 11 10 4 20 4C20 14 13 20 4 20Z" fill="#4E6B57"/>
         </svg>
-        <h1 style={{ fontSize: '1.5rem' }}>Casa de Masajes</h1>
+        <h1 style={{ fontSize: '1.5rem' }}>Equilibrium</h1>
         <p style={{ color: 'var(--color-text-soft)', marginTop: '-8px', marginBottom: '22px' }}>
           Ingresá para gestionar clientes, agenda y caja.
         </p>

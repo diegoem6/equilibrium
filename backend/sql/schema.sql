@@ -1,4 +1,4 @@
--- Esquema de base de datos para Casa de Masajes
+-- Esquema de base de datos para Equilibrium
 -- Ejecutar contra una base PostgreSQL vacía
 
 CREATE TABLE IF NOT EXISTS usuarios (

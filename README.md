@@ -1,4 +1,4 @@
-# Casa de Masajes — Sistema de gestión
+# Equilibrium — Sistema de gestión
 
 Aplicación para gestionar clientes, patologías, tratamientos, agenda de turnos y caja diaria.
 
